@@ -1,4 +1,4 @@
-{% set version = "1.2.7" %}
+{% set version = "1.2.8" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,10 +9,10 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/Gmedian_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/Gmedian/Gmedian_{{ version }}.tar.gz
-  sha256: 5378666a91de7a7bed078626869362ed5f0d0587dd5e78b1ec3d54e249b92e55
+  sha256: 4c062e5f85380db53fd8c6d0762928a119ce2cbbf56b8342e6026184594b0714
 
 build:
-  number: 4
+  number: 0
   rpaths:
     - lib/R/lib/
     - lib/
