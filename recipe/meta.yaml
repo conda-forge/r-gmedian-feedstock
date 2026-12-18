@@ -3,7 +3,7 @@
 
 package:
   name: r-gmedian
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4c062e5f85380db53fd8c6d0762928a119ce2cbbf56b8342e6026184594b0714
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
